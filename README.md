@@ -2,9 +2,9 @@
 
 ### AI Engineer | Data Scientist | Python Developer
 
-I enjoy turning ideas and real-world business challenges into practical software solutions. My interests lie in **Python, Generative AI, Machine Learning and intelligent automation**.
+I love to automate things. My interests lie in **Python, Generative AI, Machine Learning and intelligent automation**.
 
-I'm passionate about building applications that solve real-world problems, connecting data with intelligent systems and continuously learning by building.
+I'm passionate about building applications that solve real-business challenges, connecting data with intelligent systems and continuously learning by building.
 
 ---
 
