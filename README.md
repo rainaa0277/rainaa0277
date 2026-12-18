@@ -1,4 +1,4 @@
-# Hey, I'm Rishab Raina 👋
+# Hey, I'm RishabR 👋
 
 ### AI Engineer | Data Scientist | Python Developer
 
