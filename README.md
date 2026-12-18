@@ -47,9 +47,9 @@ An automated Python data pipeline that collects weather data, processes and stor
 
 ## 💼 Professional Background
 
-**Data Scientist | Sify Technologies**
+**AI Engineer | Aizen Corp**
 
-Working in the Data Science domain, with interests and experience spanning data-driven solutions, machine learning and intelligent systems.
+Working in the Data Science domain with interests and experience spanning data-driven solutions, machine learning and building intelligent systems.
 
 I enjoy bridging the gap between data science concepts and practical engineering applications.
 
@@ -82,7 +82,7 @@ I enjoy bridging the gap between data science concepts and practical engineering
 I'm always interested in learning, sharing ideas and connecting with people working in AI, Data Science and Software Engineering.
 
 <p align="center">
-  <a href="mailto:er.rishab.raina@gmail.com">
+  <a href="mailto:rainaa0277@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact%20Me-red?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
