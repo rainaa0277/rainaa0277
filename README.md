@@ -1,78 +1,94 @@
-# Hey, I'm RishabR 👋
+# Rishab Raina 👋
 
 ### AI Engineer | Data Scientist | Python Developer
 
-I enjoy turning ideas/real world business challenges into practical software solutions. My interests lie in **Python, Generative AI, Machine Learning, and intelligent automation**.
+I enjoy turning ideas and real-world business challenges into practical software solutions. My interests lie in **Python, Generative AI, Machine Learning and intelligent automation**.
 
 I'm passionate about building applications that solve real-world problems, connecting data with intelligent systems and continuously learning by building.
 
 ---
 
-## 👨‍💻 About Me
+## 🚀 About Me
 
-- 🔭 Exploring AI Engineering, LLMs and Generative AI.
-- 🐍 Building practical applications using Python.
-- 🤖 Interested in integrating LLMs into real-world workflows.
-- 🔌 Learning and working with REST APIs and system integrations.
-- 🗄️ Working with databases, automation and containerized applications.
-- 🚀 Believe in learning by building, experimenting and improving.
+- 🎓 **B.Tech in Electronics & Telecommunication(ENTC)** from **Atharva College of Engineering, University of Mumbai**
+- 🎓 **Postgraduate in Artificial Intelligence & Machine Learning (AI/ML)**
+- 🤖 **Areas of Expertise:** Machine Learning, Deep Learning, Natural Language Processing (NLP) and Python Programming
+- 💻 **Technical Interests:** Generative AI, Large Language Models (LLMs), AI Engineering and Intelligent Automation
+- 🛠️ **Tech Stack:** Python, SQL, Flask, MySQL, REST APIs, Git, Docker and Kubernetes
+- 📚 Passionate about applying computer science and AI to solve real-world problems through practical applications.
 
-## 🛠️ What I'm Building
+---
 
-A few projects I'm working on:
+## 🛠️ Projects I'm Working On
 
-| Project | What it does |
-|---|---|
-| **WHOOP Data Explorer** | A Python application that connects to the WHOOP API, handles OAuth authentication and retrieves personal fitness data for analysis. |
-| **Intelligent Watchdog Monitoring** | A sensor-monitoring application combining Python, MySQL and LLM-based analysis. |
-| **Restaurant Management System** | A Python and Flask application for managing restaurant menus, customers and orders. |
-| **Weather Logger Pipeline** | An automated data pipeline for collecting, processing and storing weather information. |
+**1. WHOOP Data Explorer**
 
-*These projects reflect my hands-on learning and development journey.*
+A Python application that integrates with the WHOOP API to retrieve daily health and fitness data from a WHOOP wearable band using OAuth authentication. Uses LLMs to analyze daily metrics, generate personalized summaries, and provide insights aligned with individual goals.
+
+**2. Weather Logger Automation Pipeline**
+
+An automated Python data pipeline that collects weather data, processes and stores it, and uses LLMs to generate intelligent weather summaries and insights.
+
+---
 
 ## ⚙️ Technology Stack
 
-**Languages & Data**
+**Languages & Data:** Python, SQL, Pandas
 
-Python · SQL · Pandas
+**AI & Machine Learning:** Generative AI, LLMs, Prompt Engineering, Groq API
 
-**AI & Machine Learning**
+**Backend & APIs:** Flask, REST APIs, Requests
 
-Generative AI · LLMs · Prompt Engineering · Groq API
+**Databases:** MySQL
 
-**Backend & APIs**
+**Tools & Infrastructure:** Git, GitHub, Docker, Postman, Linux
 
-Flask · REST APIs · Requests
-
-**Databases**
-
-MySQL
-
-**Tools & Infrastructure**
-
-Git · GitHub · Docker · Postman · Linux
+---
 
 ## 💼 Professional Background
 
-**Data Science | Sify Technologies**
+**Data Scientist | Sify Technologies**
 
 Working in the Data Science domain, with interests and experience spanning data-driven solutions, machine learning and intelligent systems.
 
 I enjoy bridging the gap between data science concepts and practical engineering applications.
 
+---
+
 ## 🎯 Current Focus
 
-- Building stronger Python programming and software engineering foundations.
+- Strengthening Python programming and software engineering foundations.
 - Developing practical LLM-powered applications.
 - Understanding API architecture, authentication and integrations.
 - Exploring end-to-end AI application development.
 
-## 🤝 Let's Connect
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-stats-extended.vercel.app/api?username=rainaa0277&show_icons=true&theme=radical" height="165" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=rainaa0277&layout=compact&theme=radical" height="165" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=rainaa0277&theme=radical" />
+</p>
+
+---
+
+## 🤝 Connect with Me
 
 I'm always interested in learning, sharing ideas and connecting with people working in AI, Data Science and Software Engineering.
 
-[Email](mailto:er.rishab.raina@gmail.com)
+<p align="center">
+  <a href="mailto:er.rishab.raina@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact%20Me-red?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
 
 ---
+
+⭐ Thanks for visiting my profile!
 
 *Build. Learn. Experiment. Repeat.* 🚀
