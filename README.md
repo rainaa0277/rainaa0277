@@ -67,9 +67,10 @@ I enjoy bridging the gap between data science concepts and practical engineering
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://vercel.app" height="165" />
-  <img src="https://vercel.app" height="165" />
+  <img src="https://github-readme-stats-seven-henna-47.vercel.app/api?username=rainaa0277&show_icons=true&theme=radical&include_all_commits=true&count_private=true" height="165" />
+  <img src="https://github-readme-stats-seven-henna-47.vercel.app/api/top-langs/?username=rainaa0277&layout=compact&theme=radical" height="165" />
 </p>
+
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=rainaa0277&theme=radical" />
