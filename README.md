@@ -2,7 +2,7 @@
 
 ### AI Engineer | Data Scientist | Python Developer
 
-I love automation. My interests lie in **Python, Generative AI, Machine Learning and intelligent automation**.
+I love to automate things. My interests lie in **Python, Generative AI, Machine Learning and intelligent automation**.
 
 I'm passionate about building applications that solve real-business bottlenecks, connecting data with intelligent systems and continuously learning by building.
 
@@ -21,19 +21,16 @@ I'm passionate about building applications that solve real-business bottlenecks,
 
 ## 🛠️ Projects I'm Working On
 
-**1. WHOOP Data Explorer**
-
-A Python application that integrates with the WHOOP API to retrieve daily health and fitness data from a WHOOP wearable band using OAuth authentication. Uses LLMs to analyze daily metrics, generate personalized summaries, and provide insights aligned with individual goals.
-
-**2. Weather Logger Automation Pipeline**
-
-An automated Python data pipeline that collects weather data, processes and stores it, and uses LLMs to generate intelligent weather summaries and insights.
+| Project | Description | |
+|---|---|---|
+| **1. WHOOP Data Explorer** | A Python application integrating WHOOP API, OAuth authentication and LLM-powered insights. | [View Project ↗](https://github.com/rainaa0277/Python_Projects/tree/main/my_whoop_analysis) |
+| **2. Weather Logger Automation Pipeline** | An automated Python data pipeline that collects weather data, processes and stores it, and uses LLMs to generate intelligent weather summaries and insights. | [View Project ↗](https://github.com/rainaa0277/Python_Projects/tree/main/weather_logger_pipeline) |
 
 ---
 
 ## ⚙️ Technology Stack
 
-**Languages & Data:** Python, SQL, Pandas
+**Languages** Python, SQL
 
 **AI & Machine Learning:** Generative AI, LLMs, Prompt Engineering, Groq API
 
@@ -78,9 +75,9 @@ I enjoy bridging the gap between data science concepts and practical engineering
 
 ---
 
-## 🤝 Connect with Me
+## 🤝 Connect Me
 
-I'm always interested in learning, sharing ideas and connecting with people working in AI, Data Science and Software Engineering.
+I'm always interested in learning, sharing ideas and connecting with people working in AI, Data Science and Softwares.
 
 <p align="center">
   <a href="mailto:rainaa0277@gmail.com">
